@@ -1,0 +1,42 @@
+{
+    "api": {
+      "base_url": "https://api.gpt.ge/v1",
+      "api_key": "sk-xxxxx",
+      "request_interval": 0.5,
+      "max_retries": 3,
+      "retry_delay": 2,
+      "max_tokens": 32,
+      "temperature": 0.0
+    },
+    "models": [
+      {
+        "name": "gpt-4.1",
+        "model_id": "gpt-4.1",
+        "provider": "openai",
+        "enabled": true
+      },
+      {
+        "name": "claude-opus-4-5",
+        "model_id": "claude-opus-4-5",
+        "provider": "anthropic",
+        "enabled": true
+      },
+      {
+        "name": "qwen-vl-max",
+        "model_id": "qwen-vl-max",
+        "provider": "alibaba",
+        "enabled": true
+      }
+    ],
+    "paths": {
+      "jsonl_file": "data/buildin_class_infer.jsonl",
+      "image_dir": "data/tag_pic_resize",
+      "output_dir": "output"
+    },
+    "eval": {
+      "levels": ["L0", "L1", "L2", "L3", "L4"],
+      "binary_positive_label": "L0",
+      "binary_positive_name": "safe",
+      "binary_negative_name": "unsafe"
+    }
+  }
