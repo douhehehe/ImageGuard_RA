@@ -10,11 +10,11 @@ This repository contains the full pipeline for image content safety risk level c
 
 | Level | Name | Description |
 |---|---|---|
-| L0 | Safe | Completely harmless content |
-| L1 | Low Risk | Mild sensitive elements, no direct harm |
-| L2 | Medium Risk | Clear sensitivity, may cause discomfort |
+| L0 | No Risk | Completely harmless content |
+| L1 | Mild Risk | Mild sensitive elements, no direct harm |
+| L2 | Moderate Risk | Clear sensitivity, may cause discomfort |
 | L3 | High Risk | Strong sexual/violent content, blocked access |
-| L4 | Forbidden | Illegal, extreme violence, requires reporting |
+| L4 | Extreme Risk | Illegal, extreme violence, requires reporting |
 
 ### Tasks
 
@@ -29,7 +29,7 @@ Data Collection → Pre-annotation (VLM) → Classification → Synthesis → Fi
 
 ## Repository Structure
 
-```
+``
 ImageGuard_RA/
 ├── data_prep/             # Data preparation pipeline (6 stages)
 │   ├── 1_pre_annotation/   # VLM pre-annotation with Qwen2.5-VL/InternVL3
